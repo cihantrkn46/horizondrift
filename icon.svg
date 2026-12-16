@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14083a"/><stop offset=".6" stop-color="#a01868"/><stop offset="1" stop-color="#ff7b3a"/></linearGradient>
+<linearGradient id="u" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe655"/><stop offset="1" stop-color="#ff3d5a"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#s)"/>
+<circle cx="256" cy="230" r="120" fill="url(#u)"/>
+<rect y="280" width="512" height="232" fill="#140a30"/>
+<path d="M226 280h60l190 232H36z" fill="#221a40"/>
+<path d="M226 280L36 512M286 280l190 232" stroke="#00f5d4" stroke-width="12"/>
+<ellipse cx="256" cy="420" rx="150" ry="20" fill="#000" opacity=".5"/>
+<g fill="#0b0d16"><rect x="128" y="372" width="54" height="48" rx="12"/><rect x="330" y="372" width="54" height="48" rx="12"/></g>
+<path d="M118 392v-52l30-22 30-68q5-12 20-12h116q15 0 20 12l30 68 30 22v52q0 10-10 10H128q-10 0-10-10z" fill="#ff2a50"/>
+<path d="M190 264h132l24 56H166z" fill="#10162e"/>
+<rect x="136" y="338" width="78" height="24" rx="8" fill="#ffd000"/><rect x="298" y="338" width="78" height="24" rx="8" fill="#ffd000"/>
+<rect x="228" y="346" width="56" height="28" rx="4" fill="#fff"/>
+<text x="256" y="112" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="62" font-weight="900" font-style="italic" fill="#fff">HORIZON</text>
+<text x="256" y="166" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="50" font-weight="900" font-style="italic" fill="#00f5d4">DRİFT</text>
+</svg>
